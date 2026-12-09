@@ -39,7 +39,7 @@ To express $\hat{y} = w_0 + w_1 x_1 + w_2 x_2$ in matrix form $\hat{y} = Xw$, we
 Because $X^T X$ is full rank and invertible, the **Normal Equation** $(X^T X)w = X^T y$ has a unique least-squares solution, solved stably via `numpy.linalg.solve()` without explicit matrix inversion. Additionally, feature standardisation ($z = (x - \mu)/\sigma$, `ddof=0`) centres the data at zero mean and scales both predictors to unit standard deviation, improving numerical conditioning without altering the 365 observations or their underlying relationships.
 
 ### Unit II — Probability and Statistics
-Using NumPy sample formulas (`ddof=1`), both predictors show strong positive linear correlation with sales (`footfall` vs `sales_thousand`: $r = 0.7021$, covariance `1632.7473`; `discount_percent` vs `sales_thousand`: $r = 0.6715$, covariance `122.5539`), while `footfall` and `discount_percent` are nearly independent ($r = 0.0299$, covariance `29.9167`).
+Using NumPy sample formulas (`ddof=1`), both predictors show strong positive linear correlation with sales (`footfall` vs `sales_thousand`: $r = 0.7021$, covariance `1632.7473`; `discount_percent` vs `sales_thousand`: $r = 0.6715$, covariance `122.5539`), while the predictors are nearly uncorrelated in this sample ($r = 0.0299$, covariance `29.9167`). A near-zero Pearson correlation indicates weak linear association; it does not establish statistical independence.
 
 For residual diagnostics ($e_i = y_i - \hat{y}_i$), the Normal Equation model yields:
 - **Mean:** `-0.000000` (centered at zero)

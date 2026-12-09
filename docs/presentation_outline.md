@@ -21,7 +21,7 @@
   - `footfall`: 192 to 850 customers (mean: `498.93`)
   - `discount_percent`: 0.04% to 29.97% (mean: `15.12%`)
   - `sales_thousand`: 49.82 to 151.39 Rs. thousand (mean: `97.54`)
-- **Correlations:** Footfall ($r = 0.7021$) and discount ($r = 0.6715$) both correlate positively with sales; predictors are nearly independent ($r = 0.0299$).
+- **Correlations:** Footfall ($r = 0.7021$) and discount ($r = 0.6715$) both correlate positively with sales; the predictors are nearly uncorrelated in this sample ($r = 0.0299$). A near-zero Pearson correlation indicates weak linear association; it does not establish statistical independence.
 - **Visual:** `plots/scatter_footfall_vs_sales.png`
 
 ---
